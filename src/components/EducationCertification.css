@@ -1,0 +1,215 @@
+.credentials__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  align-items: start;
+}
+
+.credentials__grid--single {
+  grid-template-columns: minmax(0, 760px);
+}
+
+.credentials__col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.credentials__label-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.credentials__label-icon {
+  color: var(--accent-blue-light);
+}
+
+.credentials__heading {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.edu-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.edu-item {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.edu-item__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 22px;
+}
+
+.edu-item__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent-blue-light);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+  flex-shrink: 0;
+}
+
+.edu-item__line {
+  width: 1px;
+  flex: 1;
+  margin-top: 8px;
+  background: linear-gradient(180deg, rgba(96, 165, 250, 0.4), rgba(255, 255, 255, 0.06));
+}
+
+.edu-item__card {
+  margin-bottom: 14px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: border-color var(--transition-base);
+}
+
+.edu-item:last-child .edu-item__card {
+  margin-bottom: 0;
+}
+
+.edu-item__card:hover {
+  border-color: var(--border-accent);
+}
+
+.edu-item__year {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background-color: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-blue-light);
+  margin-bottom: 8px;
+}
+
+.edu-item__degree {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.edu-item__institution {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 5px;
+}
+
+.edu-item__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Certification */
+.cert-card {
+  padding: 26px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(139, 92, 246, 0.08) 0%, rgba(12, 13, 18, 0.9) 100%);
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cert-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cert-card__badge {
+  padding: 4px 10px;
+  border-radius: 4px;
+  background-color: rgba(139, 92, 246, 0.16);
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #ddd6fe;
+}
+
+.cert-card__year {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-violet-light);
+}
+
+.cert-card__title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.cert-card__org {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.cert-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cert-card__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.cert-card__check {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--accent-violet-light);
+}
+
+.cert-card__techs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.cert-card__tech {
+  padding: 5px 11px;
+  border-radius: 4px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-primary);
+}
+
+@media (max-width: 900px) {
+  .credentials__grid {
+    grid-template-columns: 1fr;
+  }
+}

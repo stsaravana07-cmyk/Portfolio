@@ -1,0 +1,126 @@
+.experience__list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.exp-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: 36px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.012) 100%);
+  border: 1px solid var(--border-subtle);
+  transition: border-color var(--transition-base);
+}
+
+.exp-row:hover {
+  border-color: var(--border-accent);
+}
+
+.exp-row__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding-right: 16px;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.exp-row__duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: var(--radius-sm);
+  background: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--accent-blue-light);
+}
+
+.exp-row__company {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.exp-row__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.exp-row__body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.exp-row__position {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.exp-row__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.exp-row__bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.exp-row__check {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: var(--accent-violet-light);
+}
+
+.exp-row__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exp-row__tag {
+  padding: 4px 10px;
+  border-radius: 4px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 820px) {
+  .exp-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .exp-row__meta {
+    padding-right: 0;
+    padding-bottom: 16px;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
