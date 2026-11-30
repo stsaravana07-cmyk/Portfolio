@@ -5,6 +5,7 @@ import {
   Check,
   Copy,
   Download,
+  Eye,
   Github,
   Linkedin,
   Mail,
@@ -104,6 +105,16 @@ export function Hero() {
               <a href="#projects" className="btn btn--primary">
                 <span>View My Projects</span>
                 <ArrowRight size={16} aria-hidden="true" />
+              </a>
+
+              <a
+                href={PROFILE_CONFIG.resumeFilePath}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn--secondary"
+              >
+                <Eye size={16} aria-hidden="true" />
+                <span>View Resume</span>
               </a>
 
               <a

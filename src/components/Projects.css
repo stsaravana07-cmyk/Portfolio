@@ -62,7 +62,13 @@
 .project-card {
   position: relative;
   border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.032) 0%, rgba(12, 13, 18, 0.92) 100%);
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.045) 0%,
+    rgba(11, 12, 18, 0.78) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-subtle);
   overflow: hidden;
   transition:
@@ -71,10 +77,30 @@
     box-shadow var(--transition-base);
 }
 
+.project-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--accent-blue-light), var(--accent-violet-light), transparent);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+  pointer-events: none;
+  z-index: 2;
+}
+
 .project-card:hover {
   transform: translateY(-4px);
   border-color: var(--border-accent);
-  box-shadow: var(--shadow-card);
+  box-shadow:
+    var(--shadow-card),
+    0 0 28px rgba(59, 130, 246, 0.08);
+}
+
+.project-card:hover::before {
+  opacity: 1;
 }
 
 .project-card__spotlight {

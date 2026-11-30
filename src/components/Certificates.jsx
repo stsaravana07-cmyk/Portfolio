@@ -62,9 +62,8 @@ export function Certificates() {
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.5, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
             >
-              {/* Top row with issuer and category badge */}
+              {/* Date */}
               <div className="cert-card__top">
-                <span className="cert-card__category">{cert.category}</span>
                 <span className="cert-card__date">
                   <Calendar size={13} aria-hidden="true" />
                   <span>{cert.issueDate}</span>
@@ -73,50 +72,6 @@ export function Certificates() {
 
               {/* Certificate Title */}
               <h3 className="cert-card__title">{cert.title}</h3>
-
-              {/* Organization & Issuer info */}
-              <div className="cert-card__meta">
-                <div className="cert-card__meta-row">
-                  <span className="cert-card__meta-label">Issued by</span>
-                  <span className="cert-card__meta-val cert-card__meta-val--highlight">{cert.issuer}</span>
-                </div>
-
-                {cert.program && (
-                  <div className="cert-card__meta-row">
-                    <span className="cert-card__meta-label">Program</span>
-                    <span className="cert-card__meta-val">{cert.program}</span>
-                  </div>
-                )}
-
-                {cert.conductedBy && (
-                  <div className="cert-card__meta-row">
-                    <span className="cert-card__meta-label">Conducted by</span>
-                    <span className="cert-card__meta-val">{cert.conductedBy}</span>
-                  </div>
-                )}
-
-                {cert.organization && cert.organization !== cert.issuer && (
-                  <div className="cert-card__meta-row">
-                    <span className="cert-card__meta-label">Organization</span>
-                    <span className="cert-card__meta-val">{cert.organization}</span>
-                  </div>
-                )}
-              </div>
-
-              {/* Achievement or Certificate ID badge */}
-              <div className="cert-card__verification">
-                {cert.achievement ? (
-                  <div className="cert-card__achievement">
-                    <Sparkles size={14} className="cert-card__achievement-icon" aria-hidden="true" />
-                    <span>{cert.achievement}</span>
-                  </div>
-                ) : (
-                  <div className="cert-card__id">
-                    <ShieldCheck size={14} className="cert-card__id-icon" aria-hidden="true" />
-                    <span>ID: {cert.certificateId}</span>
-                  </div>
-                )}
-              </div>
 
               {/* Skills Tags */}
               <div className="cert-card__skills">

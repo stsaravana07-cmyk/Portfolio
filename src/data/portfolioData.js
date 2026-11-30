@@ -12,8 +12,8 @@ export const PROFILE_CONFIG = {
   phoneHref: 'tel:+971567308041',
   githubUrl: 'https://github.com/stsaravana07-cmyk',
   linkedinUrl: 'https://www.linkedin.com/in/saravana-muthu-s-827891451/',
-  resumeFilePath: '/Saravana_Muthu_S_Resume.pdf',
-  resumeDownloadName: 'Saravana_Muthu_S_Resume.pdf',
+  resumeFilePath: '/Saravana_Muthu_S_CV.pdf',
+  resumeDownloadName: 'Saravana_Muthu_S_CV.pdf',
 };
 
 export const HERO_CONTENT = {

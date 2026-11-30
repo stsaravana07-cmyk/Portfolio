@@ -126,7 +126,7 @@ export function Projects() {
       <motion.div className="container" {...SECTION_REVEAL}>
         <div className="projects__top">
           <div className="section-header projects__header">
-            <h2 className="section-title">Selected Work</h2>
+            <h2 className="section-title">Project Experience</h2>
           </div>
 
           <div className="projects__filters" role="tablist" aria-label="Filter projects">

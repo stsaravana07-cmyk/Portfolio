@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Linkedin, Mail, MapPin } from 'lucide-react';
+import { ArrowUp, BadgeCheck, Github, Linkedin, Mail, MapPin } from 'lucide-react';
 import { PROFILE_CONFIG } from '../data/portfolioData';
 import './Footer.css';
 
@@ -15,6 +15,16 @@ export function Footer() {
             <MapPin size={13} className="footer__pin" aria-hidden="true" />{' '}
             {PROFILE_CONFIG.location}
           </span>
+          <div className="footer__badges">
+            <span className="footer__badge footer__badge--availability">
+              <span className="footer__badge-dot" aria-hidden="true" />
+              <span>Availability: Immediate</span>
+            </span>
+            <span className="footer__badge footer__badge--visa">
+              <BadgeCheck size={13} aria-hidden="true" />
+              <span>Visit Visa</span>
+            </span>
+          </div>
         </div>
 
         <div className="footer__links">
